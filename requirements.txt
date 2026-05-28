@@ -1,0 +1,9 @@
+torch
+torchvision
+efficientnet-pytorch
+tqdm
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
